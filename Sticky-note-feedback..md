@@ -29,7 +29,8 @@
 * More use of etherpad
 * Maybe it was too fast. There are a lot of commands and ways to use them.
 
-## Green stickies
+
+## Green stickies
 
 * I liked the small test after each lesson
 * Easy to follow the workshop, thanks for the helpers
