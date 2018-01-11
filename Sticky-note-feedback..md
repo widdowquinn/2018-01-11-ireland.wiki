@@ -61,6 +61,41 @@
 
 # Git
 
+## Red stickies
+
+* A little too fast towards the end
+* Make clear collab and owner have to name the repositories different to make the exercise clearer!
+* Thank you! Overall, very good. Coffee breaks could be shorter. More clarity with conflicts - maybe one .txt file instead of mars + earth + pluto - which to edit?
+* Too fast at some stage. Too much information if you don't have any previous knowledge
+* Should add an extra day for the course - I think 2 days is not enough
+* Allocate more time for the collaborative work - very useful approach for future work
+* Not used to using nano - so fell behind cos of issues saving which resulted in some getting a bit lost/Notes on screen where there were multiple steps - cos of all the writing couldn't see, 1st few steps - maybe notes
+* Slow down when explaining please
+* With a very long file will it be complicated to see the changes with time?
+* The program is a bit difficult need more practicing
+* Examples how to use GitHub for non-code docs
+* More exercises to practice at
+* Speak louder - unable to hear when other people are talking
+
+
+## Green stickies
+
+* Clear + concise stepwise teaching
+* Thank you for this useful session. It was useful and the teachers are helpful
+* Thanks for the tutorial on GitHub
+* easier to see screen than morning session
+* It was a great workshop today/All of the lessons were delivered from simple to complex which helps me follow properly/Thanks for organising this
+* Very patient with all the questions without making you feel silly/good explanations
+* Easy to understand thanks!
+* Introduced a very useful tool to be used for future project work
+* Very well explained even though it was complicated
+* It gave me a good idea of something that I didn't know at all
+* Having the helpers is really handy to keep up!
+* really enjoyed it
+* GitHub session was informative
+* Helpers are great
+* Excellent pace and communication
+* Helpers are helpfull!
 
 
 # R (part 1)
