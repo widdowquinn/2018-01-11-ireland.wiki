@@ -100,6 +100,45 @@
 
 # R (part 1)
 
+## Red stickies
+
+* The lesson today is harder to understand than yesterday. Not really clear about some examples, e.g `apply(data, 2, sd)` (what does the `2, sd` bit mean?) or `break = seq(…)`
+* too fast
+* not completely clear the last part
+* please go slower for plotting stuff
+* nicer than yesterday R > git!
+* very slow pace at the beggining of the session
+* No "problem solving exercises" today. Do more? Initial pace too slow.
+* Look at where R scripts go in Git
+* need to use example that are related to what must students do
+* look at Git after commiting files to see the link between programs
+* May sometime you tell a lot of information together and I missed some of them
+* Parts of R were simple at beginning - a lot of time spent on easy point. Then started rushing through harder bits.
+* Link in Ydays lessons to todays
+* love analysis
+* coffee in the morning could have been slightly earlier
+* On screen demos moving too fast e.g. missing what was done on a previous screen
+
+## Green stickies
+
+* Clear functions and useful
+* Nice phase even for people who had used R before to refresh basic commands!
+* Helpers are great. Good quick tips for R
+* I learned some new features of R. great intro to R
+* The slides are organised and clear. I will use as a reference.
+* Really useful to learn how to plot graphs through code!
+* Individual help good
+* Enjoy applying to real data sets
+* All good. Pace was better today
+* Find the start a bit slow
+* Pacing was good
+* Data set ready to import, started analysis from very beginning/simple data. Very useful data manipulation techniques.
+* 2nd session was very good
+* Nice pace in morning
+* Liked all samples - started off easy and built up. Great help again.
+* I think that program has lots of advantage over Excel (of course if I know how to use it clearly)
+* Nice flow to today's work packages
+* Really clear the first part (usefull if you don't know R)
 
 
 # R (part 2)
