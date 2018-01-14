@@ -142,3 +142,40 @@
 
 
 # R (part 2)
+
+## Red stickies
+
+* If possible not rush so much the plotting & R Markdown section (it's been really good overall)
+* Bigger screen for viewing code
+* We didn't have time to go through the most important topics. Too much time spent on very basic commands
+* Probably needed a extra day to cover everything
+* the most enjoyable part of the workshop
+* Moving between screens too fast makes you miss code
+* Excellent course! Maybe drop R-markdown in interest of time constraints and concentrate on graph manipulation
+* Afternoon session was a bit fast
+* the programme is difficult so it is helpful if we do more exercises in the class
+* to go slower with coding lines on RStudio
+* A lot learnt -> unsure how to hold techniques or apply to own work. Maybe? Day3: follow on w/ own data?
+* too much information at the beginning I could catch & follow, but in the end I failed
+* slower when going through the inputs
+* nothinga
+
+
+## Green stickies
+
+* I liked learning about ggplots
+* graph aesthetics were very interesting
+* Great progression from Day 1 -> finishing
+* I think I will use most of this in my research especially RStudio
+* Thanks for your enthusiasms and the help team also
+* good introduction to programming and using coding-based programs
+* Everything really useful and clear in this second part
+* The session was amazing and useful
+* Really useful to help create beautiful figures
+* Scripts + notes being available after course. Plotting exercises were complex enough to apply to research
+* Thank you!! for organising this workshop!! -> Everything was perfect!!
+* overall would have loved more R
+* Great course with great materials
+* Great explanation of all the topics. Thanks!
+* Really well organised and so much help all the time from everyone!
+* R ggplot session was great
